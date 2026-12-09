@@ -642,13 +642,13 @@
                 <!-- Proje 6: Yıldıztepe Metro - Yakında -->
                 <article data-category="upcoming" onclick="openProjectModal(5)" class="project-card group cursor-pointer bg-white rounded-2xl border-2 border-amber-400/60 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
                     <div class="relative h-64 overflow-hidden bg-slate-200">
-                        <img src="/uploads/yildiztepe-metro-bina.jpg"
+                        <img src="/uploads/yildiztepe-metro-cephe.jpg"
                              alt="Yıldıztepe Metro Bahçelievler"
-                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-cephe.jpg','/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
                              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 cursor-zoom-in">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent pointer-events-none"></div>
                         <span class="absolute top-4 right-4 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-black/60 backdrop-blur-sm text-white shadow pointer-events-none">
-                            <i class="fa-solid fa-images text-[10px]"></i> 2 Görsel
+                            <i class="fa-solid fa-images text-[10px]"></i> 3 Görsel
                         </span>
                         <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500 text-slate-900 shadow pointer-events-none animate-pulse">
                             <i class="fa-solid fa-hourglass-half"></i>
@@ -660,11 +660,14 @@
                         </div>
                     </div>
                     <div class="flex gap-2 px-3 pt-3">
-                        <img src="/uploads/yildiztepe-metro-bina.jpg" alt="Bina"
-                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
+                        <img src="/uploads/yildiztepe-metro-cephe.jpg" alt="Cephe"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-cephe.jpg','/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
                              class="w-16 h-12 object-cover rounded-lg border-2 border-brand-gold cursor-zoom-in hover:opacity-90 transition-opacity">
+                        <img src="/uploads/yildiztepe-metro-bina.jpg" alt="Bina"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-cephe.jpg','/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 1, 'Yıldıztepe Metro – Bahçelievler')"
+                             class="w-16 h-12 object-cover rounded-lg border-2 border-transparent hover:border-brand-gold cursor-zoom-in hover:opacity-90 transition-all">
                         <img src="/uploads/yildiztepe-metro-afis.jpg" alt="Afiş"
-                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 1, 'Yıldıztepe Metro – Bahçelievler')"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-cephe.jpg','/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 2, 'Yıldıztepe Metro – Bahçelievler')"
                              class="w-16 h-12 object-cover rounded-lg border-2 border-transparent hover:border-brand-gold cursor-zoom-in hover:opacity-90 transition-all">
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
@@ -1208,7 +1211,7 @@
                 upcoming: true,
                 location: "İstanbul / Bahçelievler",
                 type: "Kentsel Dönüşüm Projesi",
-                image: "/uploads/yildiztepe-metro-bina.jpg",
+                image: "/uploads/yildiztepe-metro-cephe.jpg",
                 description: "YAKINDA BAŞLIYOR – BAHÇELİEVLER İstanbul. Modern mimari, konforlu yaşam ve yeni bir yatırım fırsatı. Yıldıztepe Metro'ya yürüme mesafesindeki projemiz kentsel dönüşüm kapsamında hayata geçirilecektir.",
                 features: [
                     "Metroya Yürüme Mesafesi",
