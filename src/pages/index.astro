@@ -100,7 +100,7 @@
                 <!-- Sol: Özel Kurumsal Marka Logosu (ERBEK GLOBAL INNOVATION) -->
                 <a href="#anasayfa" aria-label="ERBEK GLOBAL INNOVATION İnşaat Taahüt Ana Sayfa" class="group focus:outline-none shrink-0 py-1.5">
                     <div class="bg-white rounded-xl px-2.5 py-1.5 sm:px-3.5 sm:py-2 border border-slate-100 shadow-sm group-hover:shadow-md group-hover:border-slate-200/90 transition-all duration-300 flex items-center">
-                        <img src="/logo.png" alt="ERBEK GLOBAL INNOVATION İnşaat Taahüt" class="h-14 sm:h-16 w-auto block object-contain" />
+                        <img src="/logo.png?v=2" alt="ERBEK GLOBAL INNOVATION İnşaat Taahüt" class="h-14 sm:h-16 w-auto block object-contain" />
                     </div>
                 </a>
 
@@ -639,6 +639,51 @@
                     </div>
                 </article>
 
+                <!-- Proje 6: Yıldıztepe Metro - Yakında -->
+                <article data-category="upcoming" onclick="openProjectModal(5)" class="project-card group cursor-pointer bg-white rounded-2xl border-2 border-amber-400/60 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-64 overflow-hidden bg-slate-200">
+                        <img src="/uploads/yildiztepe-metro-bina.jpg"
+                             alt="Yıldıztepe Metro Bahçelievler"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
+                             class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 cursor-zoom-in">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent pointer-events-none"></div>
+                        <span class="absolute top-4 right-4 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-black/60 backdrop-blur-sm text-white shadow pointer-events-none">
+                            <i class="fa-solid fa-images text-[10px]"></i> 2 Görsel
+                        </span>
+                        <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500 text-slate-900 shadow pointer-events-none animate-pulse">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                            Yakında Başlıyor
+                        </span>
+                        <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white text-xs font-medium pointer-events-none">
+                            <span><i class="fa-solid fa-location-dot text-brand-amber mr-1.5"></i>İstanbul / Bahçelievler</span>
+                            <span class="bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-md">Kentsel Dönüşüm</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 px-3 pt-3">
+                        <img src="/uploads/yildiztepe-metro-bina.jpg" alt="Bina"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 0, 'Yıldıztepe Metro – Bahçelievler')"
+                             class="w-16 h-12 object-cover rounded-lg border-2 border-brand-gold cursor-zoom-in hover:opacity-90 transition-opacity">
+                        <img src="/uploads/yildiztepe-metro-afis.jpg" alt="Afiş"
+                             onclick="event.stopPropagation(); openLightbox(['/uploads/yildiztepe-metro-bina.jpg','/uploads/yildiztepe-metro-afis.jpg'], 1, 'Yıldıztepe Metro – Bahçelievler')"
+                             class="w-16 h-12 object-cover rounded-lg border-2 border-transparent hover:border-brand-gold cursor-zoom-in hover:opacity-90 transition-all">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-brand-dark group-hover:text-brand-gold transition-colors">
+                                Yıldıztepe Metro
+                            </h3>
+                            <p class="text-sm text-slate-600 mt-2 line-clamp-2">
+                                Yakında başlıyor – Bahçelievler, İstanbul. Modern mimari, konforlu yaşam ve yeni bir yatırım fırsatı.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-end">
+                            <span class="inline-flex items-center gap-1 text-xs font-bold text-brand-gold group-hover:translate-x-1 transition-transform">
+                                Detayları İncele <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </section>
@@ -909,7 +954,7 @@
                 <div class="lg:col-span-2">
                     <a href="#anasayfa" class="inline-block mb-5 group focus:outline-none">
                         <div class="bg-white rounded-2xl px-4 py-3 shadow-md border border-slate-700/60 group-hover:border-slate-500 transition-colors inline-block">
-                            <img src="/logo.png" alt="ERBEK GLOBAL INNOVATION İnşaat Taahüt" class="h-16 sm:h-[72px] w-auto block object-contain" />
+                            <img src="/logo.png?v=2" alt="ERBEK GLOBAL INNOVATION İnşaat Taahüt" class="h-16 sm:h-[72px] w-auto block object-contain" />
                         </div>
                     </a>
                     <p class="text-sm text-slate-400 max-w-md leading-relaxed">
@@ -1002,7 +1047,7 @@
                     </div>
                     <div>
                         <span class="text-[11px] font-bold text-slate-400 uppercase block">Durum</span>
-                        <span class="text-sm font-bold text-emerald-700">Teslim Edildi</span>
+                        <span id="modal-durum" class="text-sm font-bold text-emerald-700">Teslim Edildi</span>
                     </div>
                 </div>
 
@@ -1017,8 +1062,8 @@
                 <!-- Modal Durum & Kapat -->
                 <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-100">
                     <div class="flex items-center gap-2 text-sm text-slate-700 font-medium">
-                        <i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>
-                        <span>Bu projemiz başarıyla tamamlanmış, tüm üniteleri satılmış ve hak sahiplerine teslim edilmiştir.</span>
+                        <i id="modal-footer-icon" class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>
+                        <span id="modal-footer-text">Bu projemiz başarıyla tamamlanmış ve hak sahiplerine teslim edilmiştir.</span>
                     </div>
                     <button type="button" onclick="closeProjectModal()" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition-colors shrink-0">
                         Kapat
@@ -1156,12 +1201,36 @@
                     "Kaliteli İç Mekan Donatıları & Mutfak",
                     "Tamamlandı ve Hak Sahiplerine Teslim Edildi"
                 ]
+            },
+            {
+                title: "Yıldıztepe Metro",
+                status: "Yakında Başlıyor",
+                upcoming: true,
+                location: "İstanbul / Bahçelievler",
+                type: "Kentsel Dönüşüm Projesi",
+                image: "/uploads/yildiztepe-metro-bina.jpg",
+                description: "YAKINDA BAŞLIYOR – BAHÇELİEVLER İstanbul. Modern mimari, konforlu yaşam ve yeni bir yatırım fırsatı. Yıldıztepe Metro'ya yürüme mesafesindeki projemiz kentsel dönüşüm kapsamında hayata geçirilecektir.",
+                features: [
+                    "Metroya Yürüme Mesafesi",
+                    "Modern Cephe & Cam Balkon Mimarisi",
+                    "Zemin Kat Ticari Alanlar",
+                    "TBDY 2018 Deprem Yönetmeliğine Tam Uyum"
+                ]
             }
         ];
 
         function openProjectModal(index) {
             const project = projectsData[index];
             if (!project) return;
+
+            const up = !!project.upcoming;
+            const st = document.getElementById('modal-status');
+            st.className = 'inline-block px-3 py-1 rounded-full text-xs font-bold mb-2 shadow ' + (up ? 'bg-amber-500 text-slate-900' : 'bg-emerald-600 text-white');
+            const durum = document.getElementById('modal-durum');
+            durum.textContent = up ? 'Yakında Başlıyor' : 'Teslim Edildi';
+            durum.className = 'text-sm font-bold ' + (up ? 'text-amber-600' : 'text-emerald-700');
+            document.getElementById('modal-footer-icon').className = up ? 'fa-solid fa-hourglass-half text-amber-500 text-lg' : 'fa-solid fa-circle-check text-emerald-600 text-lg';
+            document.getElementById('modal-footer-text').textContent = up ? 'Bu proje yakında başlıyor. Detaylı bilgi için bizimle iletişime geçin: 0 554 600 79 79' : 'Bu projemiz başarıyla tamamlanmış ve hak sahiplerine teslim edilmiştir.';
 
             document.getElementById('modal-img').src = project.image;
             document.getElementById('modal-status').textContent = project.status;
